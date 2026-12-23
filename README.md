@@ -78,14 +78,14 @@ class Vasilis(SoftwareEngineer):
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://openpit.aeromine.gr/"><img src="assets/aeromine/open-pit.jpg" alt="Working quarry in 3D with its stockpiles" /></a><br /><sub><b>Quarry</b> · stockpiles, with an IoT volume example</sub></td>
-    <td width="33%" align="center"><a href="https://windfarm.aeromine.gr/"><img src="assets/aeromine/wind-farm.jpg" alt="Wind farm in 3D on the terrain" /></a><br /><sub><b>Wind Farm</b> · drone inspection, and what a blade fault costs</sub></td>
+    <td width="33%" align="center"><a href="https://openpit.aeromine.gr/"><img src="assets/aeromine/open-pit-2026-12.jpg" alt="Working quarry in 3D with its stockpiles" /></a><br /><sub><b>Quarry</b> · stockpiles, with an IoT volume example</sub></td>
+    <td width="33%" align="center"><a href="https://windfarm.aeromine.gr/"><img src="assets/aeromine/wind-farm-2026-12.jpg" alt="Wind farm in 3D on the terrain" /></a><br /><sub><b>Wind Farm</b> · drone inspection, and what a blade fault costs</sub></td>
     <td width="33%" align="center"><a href="https://realestate.aeromine.gr/"><img src="assets/aeromine/real-estate.jpg" alt="Real estate 3D viewer" /></a><br /><sub><b>Real Estate</b> · floor-by-floor viewer</sub></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://olivefarm.aeromine.gr/"><img src="assets/aeromine/olive-farm.jpg" alt="Plot of land in 3D with its boundary drawn on the model" /></a><br /><sub><b>Plot of Land</b> · boundary and area</sub></td>
-    <td width="33%" align="center"><a href="https://mall.aeromine.gr/"><img src="assets/aeromine/mall.jpg" alt="Example shopping centre in 3D" /></a><br /><sub><b>Mall Map</b> · tap a shop, the camera goes there</sub></td>
-    <td width="33%" align="center"><a href="https://office.aeromine.gr/"><img src="assets/aeromine/open-office.jpg" alt="Open office in 3D with its fire-safety equipment" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
+    <td width="33%" align="center"><a href="https://olivefarm.aeromine.gr/"><img src="assets/aeromine/olive-farm-2026-12.jpg" alt="Plot of land in 3D with its boundary drawn on the model" /></a><br /><sub><b>Plot of Land</b> · boundary and area</sub></td>
+    <td width="33%" align="center"><a href="https://mall.aeromine.gr/"><img src="assets/aeromine/mall-2026-12.jpg" alt="Example shopping centre in 3D" /></a><br /><sub><b>Mall Map</b> · tap a shop, the camera goes there</sub></td>
+    <td width="33%" align="center"><a href="https://office.aeromine.gr/"><img src="assets/aeromine/open-office-2026-12.jpg" alt="Open office in 3D with its fire-safety equipment" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
   </tr>
 </table>
 
