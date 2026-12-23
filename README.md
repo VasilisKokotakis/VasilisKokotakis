@@ -73,23 +73,23 @@ class Vasilis(SoftwareEngineer):
 <p align="center">
   <a href="https://github.com/aeromineRnD"><img src="https://img.shields.io/badge/GitHub-aeromineRnD-28e6f4?style=flat-square&logo=github&labelColor=0d1117" alt="aeromineRnD on GitHub" /></a>
   <a href="https://aeromine.gr"><img src="https://img.shields.io/badge/Website-aeromine.gr-4363ff?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="aeromine.gr" /></a>
-  <a href="https://aeromine-project-tracking-platform.vercel.app"><img src="https://img.shields.io/badge/AeroVIEW_OS-construction_tracking-e3b341?style=flat-square&labelColor=0d1117" alt="AeroVIEW OS" /></a>
+  <a href="https://www.aeromine.gr/en/aeroview-os"><img src="https://img.shields.io/badge/AeroVIEW_OS-construction_tracking-e3b341?style=flat-square&labelColor=0d1117" alt="AeroVIEW OS" /></a>
 </p>
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://aeromine-3d-open-pit.vercel.app"><img src="assets/aeromine/open-pit.jpg" alt="Open pit mine 3D map" /></a><br /><sub><b>Open Pit</b> · stockpile map</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-wind-turbines.vercel.app"><img src="assets/aeromine/wind-farm.jpg" alt="Wind farm 3D map" /></a><br /><sub><b>Wind Farm</b> · turbine & blade condition</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-real-estate.vercel.app"><img src="assets/aeromine/real-estate.jpg" alt="Real estate 3D viewer" /></a><br /><sub><b>Real Estate</b> · floor-by-floor viewer</sub></td>
+    <td width="33%" align="center"><a href="https://openpit.aeromine.gr/"><img src="assets/aeromine/open-pit.jpg" alt="Working quarry in 3D with its stockpiles" /></a><br /><sub><b>Quarry</b> · stockpiles, with an IoT volume example</sub></td>
+    <td width="33%" align="center"><a href="https://windfarm.aeromine.gr/"><img src="assets/aeromine/wind-farm.jpg" alt="Wind farm in 3D on the terrain" /></a><br /><sub><b>Wind Farm</b> · drone inspection, and what a blade fault costs</sub></td>
+    <td width="33%" align="center"><a href="https://realestate.aeromine.gr/"><img src="assets/aeromine/real-estate.jpg" alt="Real estate 3D viewer" /></a><br /><sub><b>Real Estate</b> · floor-by-floor viewer</sub></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://aeromine-3-d-olive-trees-farm.vercel.app"><img src="assets/aeromine/olive-farm.jpg" alt="Olive farm 3D map" /></a><br /><sub><b>Olive Farm</b> · grove & materials map</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-mall-map.vercel.app"><img src="assets/aeromine/mall.jpg" alt="Mall 3D map" /></a><br /><sub><b>Mall Map</b> · phased store directory</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-open-office.vercel.app"><img src="assets/aeromine/open-office.jpg" alt="Open office 3D safety map" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
+    <td width="33%" align="center"><a href="https://olivefarm.aeromine.gr/"><img src="assets/aeromine/olive-farm.jpg" alt="Plot of land in 3D with its boundary drawn on the model" /></a><br /><sub><b>Plot of Land</b> · boundary and area</sub></td>
+    <td width="33%" align="center"><a href="https://mall.aeromine.gr/"><img src="assets/aeromine/mall.jpg" alt="Example shopping centre in 3D" /></a><br /><sub><b>Mall Map</b> · tap a shop, the camera goes there</sub></td>
+    <td width="33%" align="center"><a href="https://office.aeromine.gr/"><img src="assets/aeromine/open-office.jpg" alt="Open office in 3D with its fire-safety equipment" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub>Click any scene to open the live 3D demo. Built with Three.js and Vite on top of drone photogrammetry.</sub></p>
+<p align="center"><sub>Click any scene to open the live 3D demo. Built with Three.js and Vite, most of them on drone photogrammetry. Five of them, and the <a href="https://lato.aeromine.gr/">Lato quarry</a>, share one viewer: points on the model, distance, area and height, Greek and English. Also: <a href="https://3d.aeromine.gr/">Plans to 3D</a>, a floor plan as a furnished 3D house.</sub></p>
 
 ## `$ ls ~/projects --featured`
 
